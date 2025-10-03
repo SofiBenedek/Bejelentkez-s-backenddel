@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bejelentkezés / Regisztráció</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1 id="uvd">Belepes!</h1>
+
+    <div id="login-box">
+      <h2>Bejelentkezés</h2>
+      <input type="email" id="login-email" placeholder="Email" /><br />
+      <input type="password" id="login-password" placeholder="Jelszó" /><br />
+      <button id="login-btn">Bejelentkezés</button>
+      <p>Nincs fiókod? <a href="#" id="show-register">Regisztrálj!</a></p>
+      <div id="login-msg"></div>
+    </div>
+
+    <div id="register-box" style="display: none">
+      <h2>Regisztráció</h2>
+      <input type="email" id="register-email" placeholder="Email" /><br />
+      <input
+        type="password"
+        id="register-password"
+        placeholder="Jelszó"
+      /><br />
+      <input
+        type="password"
+        id="register-password2"
+        placeholder="Jelszó megerősítése"
+      /><br />
+      <button id="register-btn">Regisztráció</button>
+      <p>Már van fiókod? <a href="#" id="show-login">Jelentkezz be!</a></p>
+      <div id="register-msg"></div>
+    </div>
+
+    <div id="success-modal" class="modal">
+      <div class="modal-content">
+        <span id="close-modal">&times;</span>
+        <h2>Sikeres bejelentkezés 🎉</h2>
+        <p>Üdv újra a rendszerben!</p>
+      </div>
+    </div>
+  </body>
+</html>
